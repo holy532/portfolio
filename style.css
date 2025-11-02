@@ -1,0 +1,244 @@
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #e9ecef;
+    /* Light gray-blue background */
+    color: #495057;
+    /* Darker gray for text */
+    line-height: 1.7;
+}
+
+
+/* Header */
+
+header {
+    background-color: #022242;
+    /* Dark Gray background */
+    color: #fff;
+    padding: 1.5rem 0;
+    text-align: left;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    margin: 0 2rem;
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+
+header nav {
+    margin-right: 2rem;
+}
+
+header nav ul {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    display: flex;
+    /* Use flexbox for navigation */
+    justify-content: flex-end;
+    /* Align items to the right */
+}
+
+header nav ul li {
+    margin: 0 1.5rem;
+}
+
+header nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+    /* Smooth hover effect */
+}
+
+header nav ul li a:hover {
+    color: #adb5bd;
+    /* Lighter gray on hover */
+}
+
+
+/* Sections */
+
+.section {
+    padding: 3rem;
+    margin: 2rem auto;
+    /* Center horizontally */
+    max-width: 900px;
+    /* Limit width for readability */
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+    /* Stronger shadow */
+}
+
+.section h2 {
+    font-size: 2rem;
+    border-bottom: 3px solid #007bff;
+    /* Blue accent color */
+    padding-bottom: 0.75rem;
+    margin-bottom: 1.5rem;
+    color: #343a40;
+}
+
+
+/* About Section */
+
+#about {
+    text-align: left;
+}
+
+.profile-image {
+    width: 80px;
+    border-radius: 12px;
+    /* More rounded corners */
+    margin-right: 2rem;
+    float: left;
+    shape-outside: circle(125px at center);
+    shape-margin: 1rem;
+}
+
+#about p {
+    font-size: 1.1rem;
+}
+
+
+/* Projects Section */
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 2rem;
+}
+
+.project {
+    border: none;
+    /* Remove border */
+    padding: 0;
+    border-radius: 8px;
+    text-align: left;
+    /* Align text left within projects */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+    /* Subtle shadow */
+    overflow: hidden;
+    /* Hide any overflow from images */
+    transition: transform 0.3s ease;
+    /* Smooth hover effect */
+}
+
+.project:hover {
+    transform: translateY(-5px);
+    /* Lift the project slightly on hover */
+}
+
+.project img {
+    width: 100%;
+    height: 250px;
+    /* Fixed height for consistent image size */
+    object-fit: cover;
+    border-radius: 8px 8px 0 0;
+    /* Rounded top corners */
+    margin-bottom: 0.75rem;
+}
+
+.project h3 {
+    font-size: 1.5rem;
+    margin: 0.5rem 1rem;
+    color: #343a40;
+}
+
+.project p {
+    margin: 0 1rem 1rem 1rem;
+    font-size: 1rem;
+    color: #6c757d;
+}
+
+.project a {
+    display: inline-block;
+    background-color: #007bff;
+    /* Blue accent color */
+    color: #fff;
+    padding: 0.75rem 1.25rem;
+    text-decoration: none;
+    border-radius: 6px;
+    margin: 0 1rem 1rem 1rem;
+    transition: background-color 0.3s ease;
+}
+
+.project a:hover {
+    background-color: #0056b3;
+    /* Darker blue on hover */
+}
+
+
+/* Contact Section */
+
+#contact p {
+    margin-bottom: 1rem;
+    font-size: 1.1rem;
+}
+
+#contact a {
+    color: #007bff;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+#contact a:hover {
+    color: #0056b3;
+    text-decoration: underline;
+}
+
+
+/* Footer */
+
+footer {
+    text-align: center;
+    padding: 1.5rem;
+    background-color: #022242;
+    ;
+    color: #fff;
+    font-size: 0.9rem;
+}
+
+
+/* Media Queries (Responsive Design) */
+
+@media (max-width: 768px) {
+    header {
+        text-align: center;
+    }
+    header h1 {
+        margin: 0;
+        font-size: 2rem;
+    }
+    header nav {
+        margin-right: 0;
+    }
+    header nav ul {
+        justify-content: center;
+        /* Center nav items */
+    }
+    header nav ul li {
+        margin: 0.5rem 1rem;
+    }
+    #about {
+        text-align: center;
+    }
+    .profile-image {
+        width: 180px;
+        float: none;
+        margin: 0 auto 1.5rem auto;
+        display: block;
+        shape-outside: none;
+    }
+    .project-grid {
+        grid-template-columns: 1fr;
+        /* Stack projects vertically */
+    }
+    .section {
+        padding: 2rem;
+        margin: 1rem auto;
+    }
+}
